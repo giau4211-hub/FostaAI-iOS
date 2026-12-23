@@ -1,0 +1,394 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F10000010000000000000001 /* FostaAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000010000000000000001 /* FostaAIApp.swift */; };
+		F10000020000000000000001 /* FostaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000020000000000000001 /* FostaTheme.swift */; };
+		F10000030000000000000001 /* iOSPlatformServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000030000000000000001 /* iOSPlatformServices.swift */; };
+		F10000040000000000000001 /* FostaAppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000040000000000000001 /* FostaAppStore.swift */; };
+		F10000050000000000000001 /* RichMessageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000050000000000000001 /* RichMessageRenderer.swift */; };
+		F10000060000000000000001 /* ChatWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000060000000000000001 /* ChatWorkspaceView.swift */; };
+		F10000070000000000000001 /* ConversationSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000070000000000000001 /* ConversationSidebarView.swift */; };
+		F10000080000000000000001 /* ProvidersSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000080000000000000001 /* ProvidersSettingsView.swift */; };
+		F10000090000000000000001 /* MemoryCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000090000000000000001 /* MemoryCenterView.swift */; };
+		F100000A0000000000000001 /* AgentsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000A0000000000000001 /* AgentsHubView.swift */; };
+		F100000B0000000000000001 /* ToolsAndSkillsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000B0000000000000001 /* ToolsAndSkillsView.swift */; };
+		F100000C0000000000000001 /* CodingWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000C0000000000000001 /* CodingWorkspaceView.swift */; };
+		F100000D0000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F200000D0000000000000001 /* Assets.xcassets */; };
+		F100000E0000000000000001 /* FostaCore in Frameworks */ = {isa = PBXBuildFile; productRef = F90000010000000000000001 /* FostaCore */; };
+		F100000F0000000000000001 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F200000F0000000000000001 /* ShareViewController.swift */; };
+		F10000100000000000000001 /* FostaShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F30000020000000000000001 /* FostaShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F80000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F40000020000000000000001;
+			remoteInfo = FostaShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F50000100000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F10000100000000000000001 /* FostaShareExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F20000010000000000000001 /* FostaAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/App/FostaAIApp.swift; sourceTree = "<group>"; };
+		F20000020000000000000001 /* FostaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/DesignSystem/FostaTheme.swift; sourceTree = "<group>"; };
+		F20000030000000000000001 /* iOSPlatformServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/iOSServices/iOSPlatformServices.swift; sourceTree = "<group>"; };
+		F20000040000000000000001 /* FostaAppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/ViewModels/FostaAppStore.swift; sourceTree = "<group>"; };
+		F20000050000000000000001 /* RichMessageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Components/RichMessageRenderer.swift; sourceTree = "<group>"; };
+		F20000060000000000000001 /* ChatWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Chat/ChatWorkspaceView.swift; sourceTree = "<group>"; };
+		F20000070000000000000001 /* ConversationSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Sidebar/ConversationSidebarView.swift; sourceTree = "<group>"; };
+		F20000080000000000000001 /* ProvidersSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Settings/ProvidersSettingsView.swift; sourceTree = "<group>"; };
+		F20000090000000000000001 /* MemoryCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Memory/MemoryCenterView.swift; sourceTree = "<group>"; };
+		F200000A0000000000000001 /* AgentsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Agents/AgentsHubView.swift; sourceTree = "<group>"; };
+		F200000B0000000000000001 /* ToolsAndSkillsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Tools/ToolsAndSkillsView.swift; sourceTree = "<group>"; };
+		F200000C0000000000000001 /* CodingWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaAIApp/Views/Workspace/CodingWorkspaceView.swift; sourceTree = "<group>"; };
+		F200000D0000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = FostaAIApp/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		F200000E0000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = FostaAIApp/Resources/Info.plist; sourceTree = "<group>"; };
+		F200000F0000000000000001 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FostaShareExtension/ShareViewController.swift; sourceTree = "<group>"; };
+		F20000100000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = FostaShareExtension/Info.plist; sourceTree = "<group>"; };
+		F20000110000000000000001 /* FostaCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = FostaCore; path = Packages/FostaCore; sourceTree = "<group>"; };
+		F30000010000000000000001 /* FostaAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FostaAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F30000020000000000000001 /* FostaShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FostaShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F50000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F100000E0000000000000001 /* FostaCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F50000050000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F60000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				F20000110000000000000001 /* FostaCore */,
+				F60000020000000000000001 /* FostaAIApp */,
+				F60000030000000000000001 /* FostaShareExtension */,
+				F60000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F60000020000000000000001 /* FostaAIApp */ = {
+			isa = PBXGroup;
+			children = (
+				F20000010000000000000001 /* FostaAIApp.swift */,
+				F20000020000000000000001 /* FostaTheme.swift */,
+				F20000030000000000000001 /* iOSPlatformServices.swift */,
+				F20000040000000000000001 /* FostaAppStore.swift */,
+				F20000050000000000000001 /* RichMessageRenderer.swift */,
+				F20000060000000000000001 /* ChatWorkspaceView.swift */,
+				F20000070000000000000001 /* ConversationSidebarView.swift */,
+				F20000080000000000000001 /* ProvidersSettingsView.swift */,
+				F20000090000000000000001 /* MemoryCenterView.swift */,
+				F200000A0000000000000001 /* AgentsHubView.swift */,
+				F200000B0000000000000001 /* ToolsAndSkillsView.swift */,
+				F200000C0000000000000001 /* CodingWorkspaceView.swift */,
+				F200000D0000000000000001 /* Assets.xcassets */,
+				F200000E0000000000000001 /* Info.plist */,
+			);
+			name = FostaAIApp;
+			sourceTree = "<group>";
+		};
+		F60000030000000000000001 /* FostaShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				F200000F0000000000000001 /* ShareViewController.swift */,
+				F20000100000000000000001 /* Info.plist */,
+			);
+			name = FostaShareExtension;
+			sourceTree = "<group>";
+		};
+		F60000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F30000010000000000000001 /* FostaAI.app */,
+				F30000020000000000000001 /* FostaShareExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F40000010000000000000001 /* FostaAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F70000020000000000000001 /* Build configuration list for PBXNativeTarget "FostaAI" */;
+			buildPhases = (
+				F50000010000000000000001 /* Sources */,
+				F50000020000000000000001 /* Frameworks */,
+				F50000030000000000000001 /* Resources */,
+				F50000100000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F80000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = FostaAI;
+			packageProductDependencies = (
+				F90000010000000000000001 /* FostaCore */,
+			);
+			productName = FostaAI;
+			productReference = F30000010000000000000001 /* FostaAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F40000020000000000000001 /* FostaShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F70000030000000000000001 /* Build configuration list for PBXNativeTarget "FostaShareExtension" */;
+			buildPhases = (
+				F50000040000000000000001 /* Sources */,
+				F50000050000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FostaShareExtension;
+			productName = FostaShareExtension;
+			productReference = F30000020000000000000001 /* FostaShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = F70000010000000000000001 /* Build configuration list for PBXProject "FostaAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = F60000010000000000000001;
+			packageReferences = (
+				F90000020000000000000001 /* XCLocalSwiftPackageReference "Packages/FostaCore" */,
+			);
+			productRefGroup = F60000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F40000010000000000000001 /* FostaAI */,
+				F40000020000000000000001 /* FostaShareExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F50000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F100000D0000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F50000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F10000010000000000000001 /* FostaAIApp.swift in Sources */,
+				F10000020000000000000001 /* FostaTheme.swift in Sources */,
+				F10000030000000000000001 /* iOSPlatformServices.swift in Sources */,
+				F10000040000000000000001 /* FostaAppStore.swift in Sources */,
+				F10000050000000000000001 /* RichMessageRenderer.swift in Sources */,
+				F10000060000000000000001 /* ChatWorkspaceView.swift in Sources */,
+				F10000070000000000000001 /* ConversationSidebarView.swift in Sources */,
+				F10000080000000000000001 /* ProvidersSettingsView.swift in Sources */,
+				F10000090000000000000001 /* MemoryCenterView.swift in Sources */,
+				F100000A0000000000000001 /* AgentsHubView.swift in Sources */,
+				F100000B0000000000000001 /* ToolsAndSkillsView.swift in Sources */,
+				F100000C0000000000000001 /* CodingWorkspaceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F50000040000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F100000F0000000000000001 /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F80000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F40000020000000000000001 /* FostaShareExtension */;
+			targetProxy = F80000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F71000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F71000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F71000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FostaAIApp/Resources/FostaAI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FostaAIApp/Resources/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.fosta.client;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		F71000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FostaAIApp/Resources/FostaAI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FostaAIApp/Resources/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.fosta.client;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		F71000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FostaShareExtension/FostaShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FostaShareExtension/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.fosta.client.share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		F71000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FostaShareExtension/FostaShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FostaShareExtension/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.fosta.client.share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F70000010000000000000001 /* Build configuration list for PBXProject "FostaAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F71000010000000000000001 /* Debug */,
+				F71000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F70000020000000000000001 /* Build configuration list for PBXNativeTarget "FostaAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F71000030000000000000001 /* Debug */,
+				F71000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F70000030000000000000001 /* Build configuration list for PBXNativeTarget "FostaShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F71000050000000000000001 /* Debug */,
+				F71000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F90000020000000000000001 /* XCLocalSwiftPackageReference "Packages/FostaCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FostaCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F90000010000000000000001 /* FostaCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F90000020000000000000001 /* XCLocalSwiftPackageReference "Packages/FostaCore" */;
+			productName = FostaCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F00000010000000000000001 /* Project object */;
+}
