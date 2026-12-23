@@ -48,14 +48,11 @@ jobs:
           echo "tag=v$VER" >> "$GITHUB_OUTPUT"
           echo "ipa_file=build/FostaAI-v${VER}-unsigned.ipa" >> "$GITHUB_OUTPUT"
 
-      - name: Select Xcode 16+
+      - name: Verify Xcode toolchain
         run: |
-          for x in /Applications/Xcode_16*.app; do
-            if [[ -d "$x" ]]; then
-              sudo xcode-select -s "$x/Contents/Developer"
-            fi
-          done
+          xcode-select -p
           xcodebuild -version
+          xcodebuild -showsdks
 
       - name: Run FostaCore Tests, Build iOS Release & Package Unsigned IPA
         run: |
