@@ -22,22 +22,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ios-build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  fostacore-tests:
-    name: FostaCore Unit & Integration Tests
-    runs-on: macos-15
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Run FostaCore Swift Package tests
-        working-directory: Packages/FostaCore
-        run: swift test
-
-  ios-ipa-build:
-    name: Build iOS App & Export IPA (macOS)
-    needs: fostacore-tests
-    runs-on: macos-15
+  build-and-release-ipa:
+    name: Test, Build iOS & Export IPA (macOS)
+    runs-on: macos-14
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -56,21 +48,22 @@ jobs:
           echo "tag=v$VER" >> "$GITHUB_OUTPUT"
           echo "ipa_file=build/FostaAI-v${VER}-unsigned.ipa" >> "$GITHUB_OUTPUT"
 
-      - name: Select Xcode 16
+      - name: Select Xcode 16+
         run: |
-          if [[ -d "/Applications/Xcode_16.2.app" ]]; then
-            sudo xcode-select -s /Applications/Xcode_16.2.app/Contents/Developer
-          elif [[ -d "/Applications/Xcode_16.1.app" ]]; then
-            sudo xcode-select -s /Applications/Xcode_16.1.app/Contents/Developer
-          elif [[ -d "/Applications/Xcode_16.0.app" ]]; then
-            sudo xcode-select -s /Applications/Xcode_16.0.app/Contents/Developer
-          fi
+          for x in /Applications/Xcode_16*.app; do
+            if [[ -d "$x" ]]; then
+              sudo xcode-select -s "$x/Contents/Developer"
+            fi
+          done
           xcodebuild -version
 
-      - name: Install XcodeGen
+      - name: Install XcodeGen (fast)
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: 1
+          HOMEBREW_NO_INSTALL_CLEANUP: 1
         run: brew install xcodegen
 
-      - name: Build FostaAI Release & Package Unsigned IPA
+      - name: Run FostaCore Tests, Build iOS Release & Package Unsigned IPA
         run: |
           chmod +x scripts/build_unsigned_ipa.sh
           ./scripts/build_unsigned_ipa.sh "${{ steps.meta.outputs.version }}"
