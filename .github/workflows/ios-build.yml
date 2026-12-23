@@ -57,12 +57,6 @@ jobs:
           done
           xcodebuild -version
 
-      - name: Install XcodeGen (fast)
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: 1
-          HOMEBREW_NO_INSTALL_CLEANUP: 1
-        run: brew install xcodegen
-
       - name: Run FostaCore Tests, Build iOS Release & Package Unsigned IPA
         run: |
           chmod +x scripts/build_unsigned_ipa.sh

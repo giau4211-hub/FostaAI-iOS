@@ -20,7 +20,7 @@ fi
 rm -rf "$BUILD_DIR"
 mkdir -p "$PAYLOAD_DIR"
 
-if command -v xcodegen >/dev/null 2>&1; then
+if [[ "${RUN_XCODEGEN:-0}" == "1" ]] && command -v xcodegen >/dev/null 2>&1; then
   echo "==> Generating fresh FostaAI.xcodeproj with XcodeGen..."
   (cd "$ROOT_DIR" && xcodegen generate)
 fi
